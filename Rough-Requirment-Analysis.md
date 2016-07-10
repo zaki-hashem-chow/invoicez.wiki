@@ -107,7 +107,7 @@ This file contains rough data that are discovered during the pre-design phase. M
             <Include a description of the interfaces as well. These could be on
             the diagram, or listed in text.>
 
-        ## ### Subsystem Descriptions
+        ## Subsystem Descriptions
             <Include a brief description of each subsystem.>
 
 
